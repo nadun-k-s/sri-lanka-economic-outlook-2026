@@ -4,13 +4,13 @@
 Survey-period household-level indicators. Values for 2019 are full-year HIES. 2025-Q1 rows are preliminary January-March 2025 results and must not be presented as full-year HIES results.
 
 ## ncpi_monthly_index_extract.csv
-Monthly headline NCPI index (2021=100), transcribed from the DCS published movements table for Jan 2022-Apr 2026. It is an extracted table, not household microdata. Verify the latest DCS workbook/release before final publication.
+Monthly headline NCPI index (2021=100), transcribed from the DCS published movements table for Jan 2022-Jun 2026. It is an extracted table, not household microdata. Verify the latest DCS workbook/release before final publication.
 
 ## latest_macro_snapshots.csv
 Latest selected macroeconomic observations displayed on DCS pages at the time this resource pack was assembled. Different indicators have different reference periods. Do not merge into a monthly time series without respecting frequency and definition.
 
 ## infographic_claims_separate.csv
-Values visible in the user-provided infographic. 2019 medians match DCS HIES. 2025 medians and the 2026 expenditure estimate are retained as claims for audit and are NOT independently verified here. Do not use these as confirmed model targets until verified against the revised HIES 2025 bulletin.
+Values visible in the user-provided infographic. The 2019 medians match DCS HIES, and the 2025 Q1 median income and expenditure values have been verified against the revised preliminary DCS HIES 2025 results. The 2026 expenditure value remains a modelled projection claim, not an observed value.
 
 ## Statistical cautions
 - A difference between separately estimated median income and median expenditure is not the median household's observed savings/deficit.
