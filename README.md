@@ -102,4 +102,4 @@ The analysis is based mainly on publications from Sri Lanka’s Department of Ce
 
 The 2025 HIES figures used here cover January–March and are preliminary. Check the publication period, definitions and any revisions when comparing them with other survey years.
 
-** I occasionally used ChatGPT to help find datasets, plan analyses, and troubleshoot during development.
+\* I occasionally used ChatGPT to help find datasets, plan analyses, and troubleshoot during development.
