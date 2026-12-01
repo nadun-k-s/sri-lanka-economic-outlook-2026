@@ -1,20 +1,58 @@
-# Sri Lanka Economic Outlook 2026
+# 🇱🇰 Sri Lanka Economic Outlook 2026
 
-This project brings together official Sri Lankan economic statistics and supporting analysis notebooks.
+An independent research project using official statistics and Python to look at Sri Lanka’s economic recovery and household welfare.
 
-## Data
+## What I’m looking at
 
-- `data/curated/household_indicators.csv` — historical HIES summary indicators and preliminary 2025 Q1 figures.
-- `data/curated/ncpi_monthly_index_extract.csv` — NCPI index data from January 2022 to April 2026.
-- `data/curated/latest_macro_snapshots.csv` — selected macroeconomic indicators with their reference periods.
-- `data/curated/infographic_claims_separate.csv` — claims from the infographic, kept separate from verified official data.
-- `metadata/source_register.csv` — official source links.
-- `metadata/DATA_DICTIONARY.md` — definitions, provenance, and statistical cautions.
+- Quarterly GDP growth and NCPI inflation
+- The relationship between growth and inflation
+- Changes in household income, expenditure and poverty
+- Differences between urban, rural and estate households
+- Whether macroeconomic recovery is reflected in household welfare
 
-Original source documents can be downloaded from the links in `metadata/source_register.csv`.
+## A few findings
 
-## Data notes
+- Average quarterly GDP growth during 2025 Q1–2026 Q2 was about **4.84%**.
+- Average year-on-year NCPI inflation over the same period was about **1.42%**.
+- Preliminary 2025 Q1 estimates put real mean household income about **32.8% below** 2019 and real median income about **39.3% below**.
+- The preliminary national poverty headcount was **16.0%**; the estate-sector estimate was **23.0%**.
 
-HIES is normally conducted over 12 months to capture seasonal variation. The HIES 2025 results used here are preliminary figures for January–March 2025, not a full-year estimate.
+These are descriptive findings, not causal estimates. The 2025 household figures cover January–March only and are preliminary.
 
-The infographic's 2025 median income (Rs. 75,882) and median expenditure (Rs. 94,057) are unverified claims and are stored separately. Its 2026 value (Rs. 101,650) is a projection, not an observed figure.
+## Charts
+
+### GDP growth and inflation
+
+![Sri Lanka GDP growth and inflation chart](notebooks/macro_recovery_gdp_inflation_2026.png)
+
+### Household welfare
+
+![Sri Lanka household welfare dashboard](notebooks/household_welfare_dashboard_2026.png)
+
+## Project files
+
+- `data/curated/` — curated datasets
+- `metadata/` — source register and data dictionary
+- `notebooks/` — analysis notebooks and charts
+- `scripts/` — data validation utility
+
+## Run the notebooks
+
+Install the dependencies and start Jupyter:
+
+```bash
+pip install -r requirements.txt
+jupyter notebook
+```
+
+Check `metadata/source_register.csv` and `metadata/DATA_DICTIONARY.md` for sources and definitions before using the data.
+
+## Notes on the analysis
+
+- The 2025 HIES figures are preliminary first-quarter estimates, not full-year results.
+- Real household income and expenditure are expressed in 2016 prices.
+- Survey timing and methods can affect comparisons across years.
+- GDP and inflation correlations are exploratory and do not show cause and effect.
+- This is independent research, not an official government forecast.
+
+Further work may cover labour markets, external trade and public finance.
