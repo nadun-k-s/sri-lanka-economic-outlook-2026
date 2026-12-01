@@ -1,0 +1,5 @@
+sector,mean_income,mean_expenditure,poverty_rate,income_cv,expenditure_cv,poverty_cv,income_expenditure_gap,expenditure_to_income_pct
+Urban,178455,158023,7.8,3.7,4.6,18.0,20432,88.55061500098064
+Rural,110613,108918,17.3,1.4,1.7,5.2,1695,98.46763038702503
+Estate,72558,88691,23.0,5.5,4.1,18.8,-16133,122.23462609222966
+Sri Lanka,120266,116191,16.0,1.4,1.6,4.8,4075,96.61167744832288

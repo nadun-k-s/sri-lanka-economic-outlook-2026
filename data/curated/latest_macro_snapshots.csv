@@ -1,0 +1,7 @@
+series,period,value,secondary_value,unit,source,notes
+NCPI,2026-10,225.1,8.5,index; YoY inflation percent,DCS home page / October 2026 NCPI release,latest_snapshot_not_joined_to_series
+CCPI,2026-10,209.9,,index; YoY inflation not included here,DCS home page / October 2026 CCPI release,latest_snapshot_not_joined_to_series
+Poverty line,2026-09,17742.0,,LKR/person/month,DCS official poverty line September 2026,monthly threshold
+Unemployment,2026-Q2,4.0,,percent,DCS Labour Force Survey Q2 2026,quarterly
+Labour force participation,2026-Q2,50.0,,percent,DCS Labour Force Survey Q2 2026,quarterly
+GDP growth,2026-Q2,4.2,,percent,DCS National Accounts Q2 2026,quarterly growth rate; check release basis

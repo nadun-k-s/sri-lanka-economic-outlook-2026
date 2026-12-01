@@ -1,0 +1,23 @@
+period,indicator,value,unit,source,status,notes
+2012/13,mean_household_income_monthly,45878.0,LKR/month,DCS Statistical Data Sheet 2024/2025,official,HIES survey period
+2016,mean_household_income_monthly,62237.0,LKR/month,DCS Statistical Data Sheet 2024/2025,official,HIES survey period
+2019,mean_household_income_monthly,76414.0,LKR/month,DCS HIES 2019 / Statistical Data Sheet,official,Full-year HIES
+2012/13,median_household_income_monthly,30814.0,LKR/month,DCS Statistical Data Sheet 2024/2025,official,HIES survey period
+2016,median_household_income_monthly,43511.0,LKR/month,DCS Statistical Data Sheet 2024/2025,official,HIES survey period
+2019,median_household_income_monthly,53333.0,LKR/month,DCS HIES 2019,official,Full-year HIES
+2012/13,mean_household_expenditure_monthly,41444.0,LKR/month,DCS Statistical Data Sheet 2024/2025,official,HIES survey period
+2016,mean_household_expenditure_monthly,54999.0,LKR/month,DCS Statistical Data Sheet 2024/2025,official,HIES survey period
+2019,mean_household_expenditure_monthly,63130.0,LKR/month,DCS HIES 2019 / Statistical Data Sheet,official,Full-year HIES
+2019,median_household_expenditure_monthly,47544.0,LKR/month,DCS HIES 2019,official,Full-year HIES
+2025-Q1,mean_household_income_monthly,120266.0,LKR/month,DCS HIES 2025 preliminary results,official_preliminary,January-March 2025 only; not full-year
+2025-Q1,mean_household_expenditure_monthly,116191.0,LKR/month,DCS HIES 2025 preliminary results,official_preliminary,January-March 2025 only; not full-year
+2025-Q1,poverty_headcount,16.0,percent,DCS HIES 2025 preliminary results,official_preliminary,January-March 2025 only; verify definition/table in bulletin
+2012/13,household_income_gini,0.48,DCS published,DCS Statistical Data Sheet 2025,official,
+2016,household_income_gini,0.45,DCS published,DCS Statistical Data Sheet 2025,official,
+2019,household_income_gini,0.46,DCS published,DCS Statistical Data Sheet 2025,official,
+2012/13,household_size,3.9,DCS published,DCS Statistical Data Sheet 2025,official,
+2016,household_size,3.8,DCS published,DCS Statistical Data Sheet 2025,official,
+2019,household_size,3.7,DCS published,DCS Statistical Data Sheet 2025,official,
+2012/13,food_ratio,37.8,DCS published,DCS Statistical Data Sheet 2025,official,
+2016,food_ratio,34.8,DCS published,DCS Statistical Data Sheet 2025,official,
+2019,food_ratio,35.1,DCS published,DCS Statistical Data Sheet 2025,official,

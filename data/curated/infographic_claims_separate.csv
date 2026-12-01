@@ -1,0 +1,6 @@
+period,indicator,value,unit,source,verification_status
+2019,median_household_income_monthly,53333,LKR/month,Infographic supplied by user,claim_matches_DCS
+2019,median_household_expenditure_monthly,47544,LKR/month,Infographic supplied by user,claim_matches_DCS
+2025-Q1,median_household_income_monthly,75882,LKR/month,Infographic supplied by user,not_yet_independently_verified
+2025-Q1,median_household_expenditure_monthly,94057,LKR/month,Infographic supplied by user,not_yet_independently_verified
+2026-projection,median_household_expenditure_monthly,101650,LKR/month,Infographic supplied by user,modelled_claim_not_observed
