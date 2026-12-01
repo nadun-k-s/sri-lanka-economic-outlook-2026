@@ -79,3 +79,25 @@ The notebooks and chart files are in `notebooks/`. The curated data is in `data/
 - This is independent research, not an official government forecast.
 
 I plan to extend the analysis to employment, the external sector and public finance.
+
+## 📚 Data and sources
+
+The analysis is based mainly on publications from Sri Lanka’s Department of Census and Statistics (DCS).
+
+| Topic | Source |
+|---|---|
+| GDP growth | [DCS National Accounts](https://www.statistics.gov.lk/NationalAccounts/StaticalInformation/GDP2015_expand) — quarterly estimates and time series (2015 base) |
+| NCPI | [Monthly NCPI releases](https://www.statistics.gov.lk/InflationAndPrices/StaticalInformation/MonthlyNCPI) and [NCPI movements](https://www.statistics.gov.lk/Resource/en/InflationAndPrices/NCPI/MovementsOf-NCPI.pdf) — index base 2021=100 |
+| NCPI methods | [DCS technical note](https://www.statistics.gov.lk/Resource/en/InflationAndPrices/NCPI/NCPITecnicalNote.pdf) |
+| Household income and expenditure | [DCS HIES publications](https://www.statistics.gov.lk/IncomeAndExpenditure/) — revised preliminary 2025 results and the 2019 final results |
+| Historical household indicators | [DCS Statistical Data Sheet 2025](https://www.statistics.gov.lk/statistical_datasheet/datasheet-2025/english) |
+| Poverty and poverty lines | [DCS poverty statistics](https://www.statistics.gov.lk/Poverty/staticalinformation) and [district poverty lines](https://www.statistics.gov.lk/povertyLine/2021_Rebase) |
+
+### Project files
+
+- [`data/curated/`](data/curated/) contains the datasets used in the analysis.
+- [`notebooks/`](notebooks/) contains the analysis notebooks and chart files.
+- [`metadata/source_register.csv`](metadata/source_register.csv) lists source links and provenance.
+- [`metadata/DATA_DICTIONARY.md`](metadata/DATA_DICTIONARY.md) describes the fields and data caveats.
+
+The 2025 HIES figures used here cover January–March and are preliminary. Check the publication period, definitions and any revisions when comparing them with other survey years.
